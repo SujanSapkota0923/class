@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block image %}
+background: linear-gradient(rgba(0, 86, 179, 0.7), rgba(0, 86, 179, 0.7)), url("{% static hero.images %}") no-repeat center center/cover;    
+    {%endblock image%}
+{% block content %}
+        <section class="hero" id="home">
+            <div class="container hero-content">
+                <h1>{{hero.title}}</h1>
+                <p>{{hero.decription}}</p>
+                <div class="hero-buttons">
+                    <a href="#about" class="btn">Learn More</a>
+                    <a href="#contact" class="btn btn-secondary">Schedule a Tour</a>
+                </div>
+            </div>
+        </section>
+{%endblock%}
